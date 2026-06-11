@@ -40,7 +40,7 @@
     "LICENSE"
   ],
   "dependencies": {
-    "joi": "^17.2.1",
+    "joi": "^18.2.1",
     "nua": "^2.0.1"
   },
   "devDependencies": {
